@@ -1,0 +1,14 @@
+# Rust build
+/target/
+
+# Windows binaries
+*.exe
+*.pdb
+
+# Compilation artifacts
+*.obj
+*.rlib
+*.rmeta
+
+# Backup files
+*.rs.bk
